@@ -13,14 +13,18 @@ export default function Layout() {
     <>
       <header className={`nav ${pathname === '/' ? 'nav--over' : ''} ${open ? 'is-open' : ''}`}>
         <Link to="/" className="brand">{site.name}</Link>
-     <button
+    
+<button
   type="button"
   className="burger"
   aria-label={open ? "Close navigation menu" : "Open navigation menu"}
   aria-expanded={open}
   aria-controls="menu"
   onClick={() => setOpen(!open)}
-></button>
+>
+  {open ? "Close" : "Menu"}
+</button>
+
         <nav id="menu" aria-label="Main">
           {links.map(([to, label]) => <NavLink key={to} to={to} end={to === '/'}>{label}</NavLink>)}
           <Link className="btn btn--sm" to="/contact">Plan your trip</Link>
