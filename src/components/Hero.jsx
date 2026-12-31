@@ -21,7 +21,7 @@ export default function Hero() {
     <section className="hero" aria-roledescription="carousel" aria-label="Featured trips"
       onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(reduced)}
       onFocus={() => setPaused(true)} onBlur={() => setPaused(reduced)}>
-      <h1 className="sr">Vizag Travels: tours, rooms and food from Visakhapatnam</h1>
+      <h1 className="sr">Vizag Travels: tours,  and food from Visakhapatnam</h1>
       {slides.map((s, k) => (
         <div key={s.photo} className={`slide ${k === i ? 'on' : ''}`} role="group" aria-label={`Slide ${k + 1} of ${n}`}>
          {k === 0 ? (
